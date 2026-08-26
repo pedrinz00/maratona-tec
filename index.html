@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA · bem-estar emocional</title>
+  <!-- Font & ícones -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(145deg, #f9f3ee 0%, #f0e7e0 100%);
+      color: #2e2a28;
+      line-height: 1.5;
+      padding: 2rem 1.5rem;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      background: rgba(255, 247, 242, 0.6);
+      backdrop-filter: blur(4px);
+      border-radius: 60px 60px 40px 40px;
+      padding: 2.5rem 2rem;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08), 0 8px 16px rgba(0, 0, 0, 0.06);
+      border: 1px solid rgba(255, 235, 225, 0.5);
+    }
+
+    /* cabeçalho */
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 3rem;
+    }
+
+    .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-icon {
+      font-size: 2.8rem;
+      color: #4f6d5e;
+      background: #e7dbd2;
+      width: 70px;
+      height: 70px;
+      border-radius: 30px 12px 30px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 12px rgba(78, 65, 56, 0.1);
+    }
+
+    .logo-text {
+      font-size: 2.2rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      color: #3d4f45;
+    }
+    .logo-text span {
+      font-weight: 300;
+      color: #b0887a;
+    }
+
+    .tagline {
+      background: #d6c8be;
+      padding: 0.6rem 1.8rem;
+      border-radius: 60px;
+      font-weight: 600;
+      font-size: 1rem;
+      color: #2e2520;
+      box-shadow: inset 0 -2px 0 #b7a79b;
+      backdrop-filter: blur(2px);
+      background: rgba(214, 200, 190, 0.5);
+      border: 1px solid #ede0d7;
+    }
+
+    .tagline i {
+      margin-right: 8px;
+      color: #6d8f7a;
+    }
+
+    /* hero + pavão */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2rem 3rem;
+      margin-bottom: 3.5rem;
+    }
+
+    .hero-text {
+      flex: 2 1 300px;
+    }
+
+    .hero-text h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      line-height: 1.2;
+      color: #2f3d36;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero-text h1 i {
+      color: #709b86;
+      margin-right: 6px;
+    }
+
+    .hero-text p {
+      font-size: 1.2rem;
+      color: #4c413b;
+      max-width: 550px;
+      margin-bottom: 2rem;
+      font-weight: 500;
+      background: rgba(255, 242, 235, 0.5);
+      padding: 0.8rem 1.5rem;
+      border-radius: 50px;
+      backdrop-filter: blur(2px);
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .btn {
+      background: #5b7b6a;
+      border: none;
+      padding: 0.9rem 2.2rem;
+      border-radius: 60px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: #fcf6f1;
+      box-shadow: 0 8px 16px rgba(65, 90, 78, 0.2);
+      transition: 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      cursor: default;
+      border: 1px solid #8fad9b;
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #5b7b6a;
+      color: #3d4f45;
+      box-shadow: none;
+      backdrop-filter: blur(4px);
+    }
+
+    .btn i {
+      font-size: 1.2rem;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 24px rgba(55, 75, 65, 0.25);
+      background: #4d6f5d;
+    }
+
+    .btn-outline:hover {
+      background: #dccfc6;
+      border-color: #3f6252;
+      color: #1f2d26;
+    }
+
+    .pavao-card {
+      flex: 1 1 260px;
+      background: #e5d7cd;
+      border-radius: 80px 20px 80px 20px;
+      padding: 1.5rem 1rem 1rem 1rem;
+      box-shadow: 0 20px 30px rgba(79, 66, 58, 0.15);
+      text-align: center;
+      background: linear-gradient(135deg, #e6d6ca, #dacbc0);
+      border: 1px solid #f0e3db;
+    }
+
+    .pavao-avatar {
+      font-size: 6rem;
+      line-height: 1;
+      color: #2d4d3c;
+      filter: drop-shadow(0 8px 12px rgba(40, 60, 45, 0.2));
+      margin-bottom: 0.2rem;
+    }
+
+    .pavao-card h3 {
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: #2d3d34;
+      background: rgba(255, 242, 235, 0.7);
+      padding: 0.2rem 0.6rem;
+      border-radius: 40px;
+      display: inline-block;
+      backdrop-filter: blur(2px);
+      margin-bottom: 0.25rem;
+    }
+
+    .pavao-card .sub {
+      font-weight: 500;
+      color: #4d3f37;
+      background: rgba(245, 232, 222, 0.6);
+      border-radius: 30px;
+      padding: 0.3rem 0.8rem;
+      font-size: 0.9rem;
+    }
+
+    .pavao-card .badge-evolucao {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 10px;
+      font-size: 0.8rem;
+      color: #2f4036;
+      background: rgba(230, 215, 202, 0.6);
+      padding: 0.2rem 1rem;
+      border-radius: 40px;
+      backdrop-filter: blur(2px);
+      font-weight: 600;
+    }
+
+    .badge-evolucao i {
+      color: #7ca58b;
+    }
+
+    /* grade de benefícios */
+    .benefits {
+      margin: 4rem 0 3rem;
+    }
+
+    .benefits h2 {
+      font-size: 2.2rem;
+      font-weight: 600;
+      color: #2a3e33;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 2rem;
+    }
+
+    .benefits h2 i {
+      color: #6b8f7b;
+      font-size: 2rem;
+    }
+
+    .grid-benefits {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.8rem;
+    }
+
+    .benefit-item {
+      background: rgba(248, 238, 230, 0.7);
+      backdrop-filter: blur(4px);
+      padding: 1.5rem 1rem;
+      border-radius: 40px 12px 40px 12px;
+      border: 1px solid #ebdbd1;
+      transition: 0.2s;
+      box-shadow: 0 4px 12px rgba(85, 70, 60, 0.04);
+    }
+
+    .benefit-item i {
+      font-size: 2.2rem;
+      color: #58806b;
+      margin-bottom: 0.5rem;
+      display: inline-block;
+    }
+
+    .benefit-item h4 {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #2d4036;
+    }
+
+    .benefit-item p {
+      font-size: 0.95rem;
+      color: #4e423b;
+    }
+
+    .benefit-item:hover {
+      background: rgba(234, 217, 206, 0.6);
+      transform: translateY(-4px);
+      border-color: #b9a697;
+    }
+
+    /* depoimento / interação com pavão */
+    .interactive-block {
+      background: #dccfc4;
+      border-radius: 60px 20px 60px 20px;
+      padding: 2rem 2.2rem;
+      margin: 3rem 0 2.5rem;
+      background: linear-gradient(120deg, #eee2d9, #dfd1c6);
+      border: 1px solid #f2e4db;
+      box-shadow: inset 0 0 0 1px rgba(255, 245, 235, 0.6);
+    }
+
+    .interactive-block .title-conversa {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .title-conversa i {
+      font-size: 2.8rem;
+      color: #3a5f4b;
+    }
+
+    .title-conversa h3 {
+      font-size: 1.9rem;
+      font-weight: 600;
+      color: #2f4238;
+    }
+
+    .bubble-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem 3rem;
+      margin-top: 1.5rem;
+      align-items: flex-start;
+    }
+
+    .bubble-adolescente {
+      background: white;
+      padding: 1.3rem 1.8rem;
+      border-radius: 30px 30px 30px 4px;
+      flex: 2 1 240px;
+      box-shadow: 0 6px 14px rgba(70, 55, 46, 0.08);
+      border: 1px solid #f3e3d9;
+    }
+
+    .bubble-adolescente p {
+      font-weight: 500;
+      font-size: 1.05rem;
+      color: #2f2a25;
+    }
+
+    .bubble-adolescente small {
+      display: block;
+      margin-top: 6px;
+      color: #75675d;
+      font-weight: 600;
+      font-size: 0.75rem;
+      letter-spacing: 0.5px;
+    }
+
+    .bubble-pavao {
+      background: #325142;
+      padding: 1.3rem 1.8rem;
+      border-radius: 30px 30px 4px 30px;
+      flex: 2 1 240px;
+      color: #f3ede8;
+      border: 1px solid #557b67;
+      box-shadow: 0 6px 14px rgba(30, 50, 38, 0.2);
+    }
+
+    .bubble-pavao i {
+      color: #c7b09b;
+      margin-right: 12px;
+    }
+
+    .bubble-pavao p {
+      font-weight: 500;
+      font-size: 1.05rem;
+    }
+
+    .bubble-pavao small {
+      display: block;
+      margin-top: 8px;
+      opacity: 0.8;
+      font-weight: 400;
+      font-size: 0.8rem;
+    }
+
+    .atividades-sugeridas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem 2rem;
+      margin-top: 1.8rem;
+      background: rgba(245, 233, 223, 0.4);
+      padding: 1.2rem 1.8rem;
+      border-radius: 60px;
+      backdrop-filter: blur(2px);
+      justify-content: center;
+    }
+
+    .atividades-sugeridas span {
+      background: #f6ede7;
+      padding: 0.3rem 1.2rem;
+      border-radius: 60px;
+      font-weight: 600;
+      color: #2f463a;
+      border: 1px solid #cfbdb1;
+      font-size: 0.9rem;
+    }
+
+    .atividades-sugeridas i {
+      color: #467a61;
+      margin-right: 6px;
+    }
+
+    .footer {
+      margin-top: 3.5rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px solid #ddcec2;
+      padding-top: 2rem;
+      color: #4b403a;
+    }
+
+    .footer .social i {
+      font-size: 1.6rem;
+      margin-left: 16px;
+      color: #5d7b6a;
+      transition: 0.2s;
+      cursor: default;
+    }
+
+    .footer .social i:hover {
+      color: #2c4b3a;
+      transform: scale(1.05);
+    }
+
+    .footer .copy {
+      font-weight: 500;
+      font-size: 0.9rem;
+    }
+
+    .badge-gratis {
+      background: #b3a392;
+      padding: 0.2rem 1.2rem;
+      border-radius: 60px;
+      color: #fcf3ec;
+      font-weight: 700;
+      background: #4a6a58;
+      font-size: 0.8rem;
+      letter-spacing: 0.5px;
+    }
+
+    @media (max-width: 700px) {
+      .container { padding: 1.5rem 1rem; }
+      .hero-text h1 { font-size: 2.4rem; }
+      .pavao-card { flex: 1 1 100%; }
+      .logo-text { font-size: 1.8rem; }
+      .tagline { font-size: 0.8rem; padding: 0.3rem 1rem; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <!-- cabeçalho -->
+  <header class="header">
+    <div class="logo-area">
+      <div class="logo-icon"><i class="fas fa-feather-alt"></i></div>
+      <div class="logo-text">NOVA <span>·</span> pavão</div>
+    </div>
+    <div class="tagline">
+      <i class="fas fa-shield-alt"></i> 13–19 anos · espaço seguro
+    </div>
+  </header>
+
+  <!-- hero + pavão -->
+  <div class="hero">
+    <div class="hero-text">
+      <h1><i class="fas fa-leaf"></i> seu confidente <br>com penas de sabedoria</h1>
+      <p><i class="fas fa-comment-dots" style="margin-right: 8px; color: #58806b;"></i> “Comparações? Ansiedade? Vamos conversar.”</p>
+      <div class="btn-group">
+        <div class="btn"><i class="fas fa-play"></i> começar agora</div>
+        <div class="btn btn-outline"><i class="fas fa-arrow-right"></i> conhecer o pavão</div>
+      </div>
+    </div>
+    <div class="pavao-card">
+      <div class="pavao-avatar"><i class="fas fa-kiwi-bird"></i></div>
+      <h3>NOVA</h3>
+      <div class="sub"><i class="fas fa-feather-alt"></i> pavão confidente</div>
+      <div class="badge-evolucao">
+        <i class="fas fa-star"></i> nível 3 · evolução <i class="fas fa-arrow-up" style="color: #3b745b;"></i>
+      </div>
+      <div style="margin-top: 10px; font-size: 0.9rem; background: #cfbcaf; border-radius: 40px; padding: 0.2rem 0.8rem; display: inline-block; backdrop-filter: blur(2px);">
+        <i class="fas fa-brain"></i> +12 atividades concluídas
+      </div>
+    </div>
+  </div>
+
+  <!-- grade benefícios (o foco) -->
+  <div class="benefits">
+    <h2><i class="fas fa-heart"></i> por que o NOVA?</h2>
+    <div class="grid-benefits">
+      <div class="benefit-item">
+        <i class="fas fa-smile"></i>
+        <h4>Autoestima</h4>
+        <p>Fortalece sua confiança longe da validação externa.</p>
+      </div>
+      <div class="benefit-item">
+        <i class="fas fa-comments"></i>
+        <h4>Desabafo seguro</h4>
+        <p>Converse sem julgamento com o pavão que te escuta.</p>
+      </div>
+      <div class="benefit-item">
+        <i class="fas fa-spa"></i>
+        <h4>Hábitos saudáveis</h4>
+        <p>Atividades leves para reduzir ansiedade e comparativos.</p>
+      </div>
+      <div class="benefit-item">
+        <i class="fas fa-gem"></i>
+        <h4>Evolução visual</h4>
+        <p>O pavão muda conforme seu progresso — incentive-se!</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- interação pavão + adolescente (reflexivo) -->
+  <div class="interactive-block">
+    <div class="title-conversa">
+      <i class="fas fa-feather"></i>
+      <h3>conversa com o pavão</h3>
+      <span style="background: #9db7a8; padding: 0.2rem 1.2rem; border-radius: 40px; color: #1e2d24; font-weight: 600; font-size: 0.8rem;"><i class="fas fa-circle" style="color: #c0e0cd;"></i> online agora</span>
+    </div>
+
+    <div class="bubble-box">
+      <div class="bubble-adolescente">
+        <p><i class="fas fa-user" style="color: #9a7b6a; margin-right: 8px;"></i> “Me sinto mal vendo as postagens dos outros... parece que todo mundo é mais feliz.”</p>
+        <small><i class="far fa-clock"></i> há 2 min · adolescente, 16 anos</small>
+      </div>
+      <div class="bubble-pavao">
+        <p><i class="fas fa-kiwi-bird"></i> “Entendo. Que tal fazermos uma pausa? Respire comigo e pense: o que você vê de especial em você hoje?”</p>
+        <small><i class="fas fa-feather-alt"></i> NOVA · pavão confidente</small>
+      </div>
+    </div>
+
+    <!-- atividades sugeridas (bem-estar) -->
+    <div class="atividades-sugeridas">
+      <span><i class="fas fa-pencil-alt"></i> escreva 3 coisas boas</span>
+      <span><i class="fas fa-wind"></i> respiração 4-7-8</span>
+      <span><i class="fas fa-mobile-alt"></i> 15min sem rede social</span>
+      <span><i class="fas fa-heart"></i> elogie seu reflexo</span>
+    </div>
+    <p style="margin-top: 1rem; font-weight: 500; color: #3b3530; background: rgba(225, 209, 198, 0.3); border-radius: 60px; padding: 0.2rem 1.2rem; display: inline-block;">
+      <i class="fas fa-check-circle" style="color: #457a62;"></i> atividades concluídas hoje: 3 · evolução +7%
+    </p>
+  </div>
+
+  <!-- rodapé -->
+  <footer class="footer">
+    <div class="copy">
+      <i class="fas fa-feather-alt" style="margin-right: 6px; color:#5b7b6a;"></i> NOVA · bem-estar para adolescentes
+      <span class="badge-gratis" style="margin-left: 12px;"><i class="fas fa-gem"></i> gratuito</span>
+    </div>
+    <div class="social">
+      <i class="fab fa-instagram"></i>
+      <i class="fab fa-tiktok"></i>
+      <i class="fab fa-youtube"></i>
+      <i class="fas fa-envelope"></i>
+    </div>
+  </footer>
+
+  <!-- mensagem final acessível -->
+  <div style="margin-top: 1.5rem; font-size: 0.8rem; background: #ddd0c5; border-radius: 80px; padding: 0.4rem 1.4rem; display: inline-block; backdrop-filter: blur(2px); background: rgba(205, 188, 176, 0.3);">
+    <i class="fas fa-lock" style="color: #2c4f3d;"></i> ambiente seguro e acolhedor · 13–19 anos
+  </div>
+</div>
+</body>
+</html>
